@@ -212,6 +212,9 @@ figure.portrait img{width:100%;height:auto;border:1px solid var(--line-strong)}
   background:transparent;border:0;border-bottom:1px solid rgba(10,46,92,.48);border-radius:0;
   padding:12px 2px;transition:border-color .15s;
 }
+/* Long option text must not widen the page on phones. */
+.field{min-width:0}
+.field select{width:100%;min-width:0}
 .field select:hover{border-bottom-color:var(--navy)}
 .field select:focus{outline:0;border-color:var(--navy);box-shadow:0 1px 0 0 var(--navy)}
 
