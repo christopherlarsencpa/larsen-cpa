@@ -30,6 +30,10 @@
 
 - HOA tax returns and bookkeeping: federal and California tax returns and bookkeeping
   for homeowners and condominium associations.
+- Restaurant accounting and tax preparation: bookkeeping, point-of-sale and delivery app
+  reconciliation, food cost and prime cost reporting, federal and California tax returns,
+  FICA tip credit (Form 8846), Form 8027, California sales tax returns, Form 571-L, and
+  CAM charge review for independent restaurants, cafes, and bars.
 - Real estate accounting: lease compliance and CAM audits for commercial tenants. The
   annual operating expense or CAM reconciliation a landlord issues is examined against
   the tenant's own lease and the supporting expense schedules. The output is a written
@@ -56,9 +60,10 @@ always contingency-based, and no recovery amount is promised.
 - [Home](https://christopherlarsencpa.com/): what the practice does, how an engagement runs.
 - [Small Business Accounting](https://christopherlarsencpa.com/small-business-accounting.html): bookkeeping, financial statements, business tax returns.
 - [Personal Tax Preparation](https://christopherlarsencpa.com/personal-tax-preparation.html): individual and family tax preparation.
-- [Additional Services](https://christopherlarsencpa.com/other-services.html): HOA tax returns and bookkeeping, real estate accounting, entity selection, budgeting and forecasting, special projects.
+- [Additional Services](https://christopherlarsencpa.com/other-services.html): HOA tax returns and bookkeeping, restaurant accounting and tax, real estate accounting, entity selection, budgeting and forecasting, special projects.
 - [Real Estate Accounting](https://christopherlarsencpa.com/real-estate-accounting.html): lease compliance, CAM reviews, 1031 exchange reporting, real estate accounting.
 - [HOA Tax Returns and Bookkeeping](https://christopherlarsencpa.com/hoa-tax-returns.html): federal and California returns and bookkeeping for homeowners and condominium associations.
+- [Restaurant Accounting and Tax Preparation](https://christopherlarsencpa.com/restaurant-accounting.html): bookkeeping, reporting, tax returns, tip credit, and sales tax for California restaurants.
 - [SB 1103 and CAM Charges](https://christopherlarsencpa.com/sb-1103-cam-charges.html): what California Civil Code Section 1950.9 requires of landlords charging small tenants for operating costs.
 - [About](https://christopherlarsencpa.com/about.html): background, credentials, license number.
 - [Contact](https://christopherlarsencpa.com/contact.html): enquiry form and email address.
